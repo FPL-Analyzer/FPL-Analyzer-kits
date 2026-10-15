@@ -2,7 +2,7 @@
 
 <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/d4b3e0d1-e7c9-4b6e-8693-541ea75041f7" />
 
-# FPL Analyzer kits
+# FPL Analyzer kits    
 
 FPL Analyzer's kit designs are simple, sponsorless, logoless and eye catching at the same time 
 
