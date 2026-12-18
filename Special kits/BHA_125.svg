@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 106" width="240" height="240" role="img" aria-label="Brighton &amp; Hove Albion 125th anniversary jersey">
+ <defs><clipPath id="clipbha"><path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z"/></clipPath>
+<linearGradient id="sheenbha" x1="0%" y1="0%" x2="60%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+  <stop offset="30%" stop-color="#ffffff" stop-opacity="0.04"/>
+  <stop offset="70%" stop-color="#000000" stop-opacity="0.06"/>
+  <stop offset="100%" stop-color="#000000" stop-opacity="0.20"/>
+</linearGradient>
+<radialGradient id="chestbha" cx="50%" cy="28%" r="38%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shadowbha" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#000000" stop-opacity="0.35"/>
+  <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+</radialGradient>
+<pattern id="weavebha" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+  <line x1="0" y1="0" x2="0" y2="3.2" stroke="#000000" stroke-width="0.5" opacity="0.05"/>
+</pattern>
+<linearGradient id="annivBasebha" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#16A9DD"/><stop offset=".58" stop-color="#078EC9"/><stop offset="1" stop-color="#006DAF"/></linearGradient></defs>
+ <ellipse cx="50" cy="99" rx="34" ry="5" fill="url(#shadowbha)"/>
+ <g clip-path="url(#clipbha)">
+ <rect width="100" height="100" fill="url(#annivBasebha)"/><path d="M27 41 Q32 50 31 68 L30 97 M73 41 Q68 50 69 68 L70 97" fill="none" stroke="#005F9E" stroke-width=".65" opacity=".22"/>
+ <rect width="100" height="100" fill="url(#weavebha)" opacity=".7"/>
+ <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#000" stroke-opacity=".12" stroke-width=".6"/>
+ <path d="M28 93 Q50 95 72 93" fill="none" stroke="#000" stroke-opacity=".14" stroke-width=".55"/>
+ <path d="M40 8 C43 17 57 17 60 8" fill="none" stroke="#047FB9" stroke-width="3.2" stroke-linecap="round"/><path d="M38.250 9.357 Q37 9 37.272 10.271 L39.728 21.729 Q40 23 41.115 22.331 L48.885 17.669 Q50 17 49.081 16.081 L44.919 11.919 Q44 11 42.750 10.643 Z" fill="#0784BD"/><path d="M61.750 9.357 Q63 9 62.728 10.271 L60.272 21.729 Q60 23 58.885 22.331 L51.115 17.669 Q50 17 50.919 16.081 L55.081 11.919 Q56 11 57.250 10.643 Z" fill="#0784BD"/><path d="M48.8 18 Q50 17.4 51.2 18 L51.2 27 Q50 28 48.8 27 Z" fill="#0784BD"/><circle cx="50" cy="20.7" r=".65" fill="#B7EAF8" opacity=".8"/>
+ <rect width="100" height="100" fill="url(#chestbha)" opacity=".62"/>
+ <rect width="100" height="100" fill="url(#sheenbha)" opacity=".7"/>
+ </g>
+ <path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="1.1"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 106" width="240" height="240" role="img" aria-label="Manchester City orange special jersey">
+  <defs>
+    <path id="shirt-mci-special" d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z"/>
+    <clipPath id="clip-mci-special"><use href="#shirt-mci-special"/></clipPath>
+    <clipPath id="body-mci-special"><path d="M37 13 Q50 3 63 13 C69 20 73 32 73 46 V100 H27 V46 C27 32 31 20 37 13 Z"/></clipPath>
+    <linearGradient id="base-mci-special" x2="69%" y2="100%">
+      <stop stop-color="#FF864C"/><stop offset=".46" stop-color="#F46A30"/><stop offset="1" stop-color="#DC4C1E"/>
+    </linearGradient>
+    <linearGradient id="marble-mci-special" x2="90%" y2="100%">
+      <stop stop-color="#FFD5A2" stop-opacity=".88"/><stop offset=".46" stop-color="#FFE1AD" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#FFC787" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="sheen-mci-special" x2="62%" y2="100%">
+      <stop stop-color="#FFF2DB" stop-opacity=".19"/><stop offset=".32" stop-color="#FFF2DB" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#74301A" stop-opacity=".17"/>
+    </linearGradient>
+    <radialGradient id="chest-mci-special" cx="49%" cy="29%" r="42%">
+      <stop stop-color="#FFF0D0" stop-opacity=".18"/><stop offset="1" stop-color="#FFF0D0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow-mci-special"><stop stop-color="#000000" stop-opacity=".35"/><stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>
+    <filter id="marble-softness-mci-special" x="-12%" y="-5%" width="124%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency=".22 .17" numOctaves="2" seed="23" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation=".42"/>
+    </filter>
+    <pattern id="weave-mci-special" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0 V2.8" stroke="#7E321E" stroke-opacity=".085" stroke-width=".36"/>
+      <path d="M1.4 0 V2.8" stroke="#FFD5B0" stroke-opacity=".1" stroke-width=".3"/>
+    </pattern>
+    <pattern id="flecks-mci-special" width="19" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+      <path d="M2 1 L5 2 L4 5 L2 4 Z M11 7 L14 6 L15 9 L12 11 Z M5 16 L8 14 L9 18 L6 20 Z M17 19 L19 20 L18 23 L16 22 Z" fill="#FFE0AE" opacity=".16"/>
+      <path d="M6 7 L8 6 L9 10 L7 11 Z M14 15 L17 13 L16 17 L13 18 Z" fill="#C64221" opacity=".11"/>
+    </pattern>
+  </defs>
+  <ellipse cx="50" cy="99" rx="34" ry="5" fill="url(#shadow-mci-special)"/>
+  <g clip-path="url(#clip-mci-special)">
+    <rect width="100" height="100" fill="url(#base-mci-special)"/>
+    <g clip-path="url(#body-mci-special)">
+      <g fill="url(#marble-mci-special)" opacity=".82" filter="url(#marble-softness-mci-special)">
+        <path d="M49 12 C41 20 49 28 44 36 C40 43 46 50 43 57 C40 65 48 68 46 77 C43 85 50 91 48 101 H54 C57 90 49 84 52 76 C56 68 47 63 49 56 C53 48 47 44 51 36 C55 28 47 23 54 15 Z"/>
+        <path d="M45 27 C54 27 58 21 66 22 L70 26 C62 24 58 32 50 31 Z M47 42 C39 45 36 40 29 43 L27 48 C36 43 41 50 47 47 Z"/>
+        <path d="M47 60 C55 55 59 60 65 54 L69 55 C64 65 56 60 50 66 Z M48 79 C40 75 36 81 30 77 L27 80 C35 87 41 79 50 85 Z"/>
+        <path d="M59 14 L62 20 L59 28 L61 31 L56 37 L54 33 L57 27 L55 22 Z M34 51 L37 54 L34 60 L37 66 L34 71 L31 66 L32 59 Z"/>
+        <path d="M60 68 L64 65 L66 68 L63 73 L66 77 L62 82 L59 79 L61 75 Z M40 86 L43 90 L41 96 L44 101 H39 L38 96 Z"/>
+      </g>
+      <g fill="#FF9D54" opacity=".7">
+        <path d="M49 20 L47 25 L50 29 L47 34 L50 36 L53 29 L50 25 Z M45 48 L45 53 L48 57 L46 61 L49 63 L51 56 Z"/>
+        <path d="M49 69 L47 74 L50 79 L48 83 L51 87 L53 79 L50 74 Z M40 30 L43 33 L41 39 L38 37 Z M55 89 L59 87 L60 91 L56 95 Z"/>
+      </g>
+      <path d="M55 17 C48 26 56 29 52 39 M39 45 Q48 46 44 55 M54 60 Q62 61 66 56 M43 76 Q49 80 46 88" fill="none" stroke="#FFE5BE" stroke-opacity=".32" stroke-width=".7" stroke-linecap="round"/>
+    </g>
+    <rect width="100" height="100" fill="url(#flecks-mci-special)"/>
+    <path d="M23 16 L28 22 L24 29 L26 35 M77 16 L72 22 L76 29 L74 35" fill="none" stroke="#FFE2BE" stroke-opacity=".7" stroke-width=".62"/>
+    <path d="M18 23 L21 29 L18 36 M82 23 L79 29 L82 36" fill="none" stroke="#F9B87D" stroke-opacity=".6" stroke-width=".5"/>
+    <rect width="100" height="100" fill="url(#weave-mci-special)"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#97341F" stroke-opacity=".42" stroke-width=".9"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#FFE7C6" stroke-opacity=".6" stroke-width=".46" transform="translate(0,-.6)"/>
+    <path d="M30 49 Q34 66 32 88 M70 49 Q66 66 68 88" fill="none" stroke="#A33920" stroke-opacity=".16" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M33 50 Q36 68 34 89 M67 50 Q64 68 66 89" fill="none" stroke="#FFE5C2" stroke-opacity=".15" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M28 93 Q50 95.6 72 93" fill="none" stroke="#9A361F" stroke-opacity=".39" stroke-width=".72"/>
+    <path d="M28 92.3 Q50 94.9 72 92.3" fill="none" stroke="#FFD1A0" stroke-opacity=".62" stroke-width=".4"/>
+    <path d="M39 8 Q50 3.5 61 8 C59 16 41 16 39 8 Z" fill="#4A3028"/>
+    <path d="M39.5 8 C41.5 16.1 58.5 16.1 60.5 8" fill="none" stroke="#ED692F" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M39.1 7.4 L40.6 11.9 M60.9 7.4 L59.4 11.9" fill="none" stroke="#22252A" stroke-width="2.8"/>
+    <path d="M40 8.1 C42.3 15 57.7 15 60 8.1" fill="none" stroke="#FFB475" stroke-width=".48"/>
+    <path d="M49.25 14.1 H50.75 L51 20.2 H49 Z" fill="#DB5829"/>
+    <path d="M50 15.2 V19.5" stroke="#A84427" stroke-width=".5"/><circle cx="50" cy="16.3" r=".59" fill="#24252A"/>
+    <path d="M12.8 43.9 C16 47.4 19.9 49.2 24 47.8 M87.2 43.9 C84 47.4 80.1 49.2 76 47.8" fill="none" stroke="#24272B" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M13 43.3 C16.2 46.8 20 48.5 23.8 47.2 M87 43.3 C83.8 46.8 80 48.5 76.2 47.2" fill="none" stroke="#525357" stroke-opacity=".8" stroke-width=".5" stroke-linecap="round"/>
+    <rect width="100" height="100" fill="url(#chest-mci-special)"/><rect width="100" height="100" fill="url(#sheen-mci-special)"/>
+  </g>
+  <use href="#shirt-mci-special" fill="none" stroke="#76351F" stroke-opacity=".48" stroke-width="1"/>
+</svg>

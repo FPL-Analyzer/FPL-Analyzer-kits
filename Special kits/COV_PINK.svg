@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 106" width="240" height="240" role="img" aria-label="CovPinkentry City all-pink jersey">
+  <defs>
+<clipPath id="clipcov-pink"><path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z"/></clipPath>
+<linearGradient id="sheencov-pink" x1="0%" y1="0%" x2="60%" y2="100%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+  <stop offset="30%" stop-color="#ffffff" stop-opacity="0.04"/>
+  <stop offset="70%" stop-color="#000000" stop-opacity="0.06"/>
+  <stop offset="100%" stop-color="#000000" stop-opacity="0.20"/>
+</linearGradient>
+<radialGradient id="chestcov-pink" cx="50%" cy="28%" r="38%">
+  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+  <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shadowcov-pink" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#000000" stop-opacity="0.35"/>
+  <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+</radialGradient>
+<pattern id="weavecov-pink" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+  <line x1="0" y1="0" x2="0" y2="3.2" stroke="#000000" stroke-width="0.5" opacity="0.025"/>
+</pattern>
+<pattern id="mottleCovPink" width="13" height="15" patternUnits="userSpaceOnUse"><path d="M1 1 L5 0 L6 3 L4 5 L0 4 Z M8 6 L12 5 L13 9 L10 11 L7 9 Z M1 10 L4 8 L6 12 L4 15 L0 14 Z" fill="#B84D87" opacity="0.14"/><path d="M8 0 L11 2 L9 4 L7 3 Z M5 6 L7 7 L6 9 L4 8 Z" fill="#F5BCDA" opacity="0.22"/></pattern><pattern id="stripeCovPink" x="46" width="15.2" height="100" patternUnits="userSpaceOnUse"><rect width="15.2" height="100" fill="#E996BD"/><rect width="7.8" height="100" fill="#DA77AB"/><rect width="7.8" height="100" fill="url(#mottleCovPink)"/></pattern>
+  </defs>
+  <ellipse cx="50" cy="99" rx="34" ry="5" fill="url(#shadowcov-pink)"/>
+  <g clip-path="url(#clipcov-pink)">
+    <rect width="100" height="100" fill="url(#stripeCovPink)"/>
+    <path d="M0 0 H37 Q28 27 27 46 L22 52 H0 Z M100 0 H63 Q72 27 73 46 L78 52 H100 Z" fill="#DD7CAA"/>
+    <rect width="100" height="100" fill="url(#weavecov-pink)"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46 M28 93 C40 94 60 94 72 93" fill="none" stroke="#000000" stroke-opacity="0.1" stroke-width="0.6"/>
+    <path d="M40 8 C43 17 57 17 60 8" fill="none" stroke="#C15E95" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M40 7.5 C43 16.5 57 16.5 60 7.5" fill="none" stroke="#F0A3C7" stroke-width="0.65" stroke-linecap="round"/>
+    <path d="M12 44 C15 47 19 49 24 48 M88 44 C85 47 81 49 76 48" fill="none" stroke="#C9659A" stroke-width="2.4"/>
+    <path d="M12 44 C15 47 19 49 24 48 M88 44 C85 47 81 49 76 48" fill="none" stroke="#F1ACCE" stroke-width="0.6" transform="translate(0,-0.5)"/>
+    <path d="M31 51 Q34 67 31.5 87 M68.5 51 Q66 67 68.5 87 M43 26 Q41 53 43 86 M57 26 Q59 53 57 86" fill="none" stroke="#FFFFFF" stroke-opacity="0.075" stroke-width="1" stroke-linecap="round"/>
+    <path d="M28 91.5 Q50 93.8 72 91.5" fill="none" stroke="#F2AFD0" stroke-opacity="0.42" stroke-width="0.45"/>
+    <rect width="100" height="100" fill="url(#chestcov-pink)"/>
+    <rect width="100" height="100" fill="url(#sheencov-pink)"/>
+  </g>
+  <path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z" fill="none" stroke="#000000" stroke-opacity="0.3" stroke-width="1.3"/>
+</svg>

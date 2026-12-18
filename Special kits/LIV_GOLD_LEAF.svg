@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 106" width="240" height="240" role="img" aria-label="Liverpool Gold Leaf jersey">
+  <defs>
+    <clipPath id="clip-liv-gold-leaf"><path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z"/></clipPath>
+    <clipPath id="body-liv-gold-leaf"><path d="M37 13 Q50 3 63 13 C69 20 73 32 73 46 V100 H27 V46 C27 32 31 20 37 13 Z"/></clipPath>
+    <linearGradient id="base-liv-gold-leaf" x2="73%" y2="100%">
+      <stop stop-color="#33302E"/><stop offset="0.49" stop-color="#242124"/><stop offset="1" stop-color="#181619"/>
+    </linearGradient>
+    <linearGradient id="trim-liv-gold-leaf" x2="90%" y2="90%">
+      <stop stop-color="#F4D979"/><stop offset="0.51" stop-color="#D1A84F"/><stop offset="1" stop-color="#E9C873"/>
+    </linearGradient>
+    <linearGradient id="sheen-liv-gold-leaf" x2="66%" y2="100%">
+      <stop stop-color="#FFFFFF" stop-opacity="0.13"/><stop offset="0.41" stop-color="#FFFFFF" stop-opacity="0.015"/><stop offset="1" stop-color="#000000" stop-opacity="0.23"/>
+    </linearGradient>
+    <radialGradient id="chest-liv-gold-leaf" cx="49%" cy="29%" r="40%">
+      <stop stop-color="#F5E3C5" stop-opacity="0.12"/><stop offset="1" stop-color="#F5E3C5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow-liv-gold-leaf">
+      <stop stop-color="#000000" stop-opacity="0.38"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lattice-liv-gold-leaf" x="44" y="10" width="12" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7 L6 0 L12 7 L6 14 Z" fill="#BDAA94" fill-opacity="0.055" stroke="#DEC079" stroke-opacity="0.83" stroke-width="0.58"/>
+      <path d="M6 3.5 Q8.7 5.2 6 7 Q3.3 5.2 6 3.5 Z M6 7 Q8.7 8.8 6 10.5 Q3.3 8.8 6 7 Z M2.8 7 Q4.4 4.5 6 7 Q4.4 9.5 2.8 7 Z M6 7 Q7.6 4.5 9.2 7 Q7.6 9.5 6 7 Z" fill="none" stroke="#C8AF90" stroke-opacity="0.22" stroke-width="0.23"/>
+    </pattern>
+    <pattern id="weave-liv-gold-leaf" width="2.8" height="2.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0 V2.8 M1.4 0 V2.8" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="0.25"/>
+    </pattern>
+  </defs>
+  <ellipse cx="50" cy="99" rx="34" ry="5" fill="url(#shadow-liv-gold-leaf)"/>
+  <g clip-path="url(#clip-liv-gold-leaf)">
+    <rect width="100" height="100" fill="url(#base-liv-gold-leaf)"/>
+    <rect width="100" height="100" fill="url(#lattice-liv-gold-leaf)" clip-path="url(#body-liv-gold-leaf)"/>
+    <rect width="100" height="100" fill="url(#weave-liv-gold-leaf)"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#100F12" stroke-opacity="0.65" stroke-width="0.95"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#7D6E5E" stroke-opacity="0.38" stroke-width="0.48" transform="translate(0,-0.55)"/>
+    <path d="M31 50 Q34 67 32 88 M69 50 Q66 67 68 88 M42 29 Q40 53 42 86 M57 29 Q59 53 57 86" fill="none" stroke="#F3E5D7" stroke-opacity="0.052" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M28 93 Q50 95.6 72 93" fill="none" stroke="#100E11" stroke-opacity="0.67" stroke-width="0.7"/>
+    <path d="M28 92.3 Q50 94.9 72 92.3" fill="none" stroke="#746756" stroke-opacity="0.4" stroke-width="0.45"/>
+    <path d="M38.3 8.5 Q50 3.4 61.7 8.5 C59.9 13.5 54.8 16.2 50 18.5 C45.2 16.2 40.1 13.5 38.3 8.5 Z" fill="url(#trim-liv-gold-leaf)"/>
+    <path d="M39.2 10.3 Q50 12.7 60.8 10.3 C57.5 14 53.8 16.3 50 18.5 C46.2 16.3 42.5 14 39.2 10.3 Z" fill="#282329"/>
+    <path d="M38.5 8.4 C40 13.2 45.7 16.1 50 18.5 M61.5 8.4 C60 13.4 54.1 17 46.5 20.6" fill="none" stroke="#211D22" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M38.6 8.2 C40 12.8 45.8 15.7 50.2 18 M61.4 8.2 C59.9 13.2 53.9 16.7 46.7 20.2" fill="none" stroke="url(#trim-liv-gold-leaf)" stroke-width="1.45" stroke-linecap="round"/>
+    <path d="M12.8 44 C16 47.4 19.9 49.2 24 47.8 M87.2 44 C84 47.4 80.1 49.2 76 47.8" fill="none" stroke="#171419" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M13 43.5 C16.2 46.7 20 48.4 23.8 47.1 M87 43.5 C83.8 46.7 80 48.4 76.2 47.1" fill="none" stroke="#5A524C" stroke-opacity="0.5" stroke-width="0.52"/>
+    <rect width="100" height="100" fill="url(#chest-liv-gold-leaf)"/>
+    <rect width="100" height="100" fill="url(#sheen-liv-gold-leaf)"/>
+  </g>
+  <path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z" fill="none" stroke="#0D0C0E" stroke-opacity="0.44" stroke-width="1.15"/>
+</svg>

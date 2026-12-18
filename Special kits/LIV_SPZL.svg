@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 106" width="240" height="240" role="img" aria-label="Liverpool SPZL jersey">
+  <defs>
+    <clipPath id="clip-liv-spzl"><path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z"/></clipPath>
+    <linearGradient id="base-liv-spzl" x1="0" y1="0" x2="0.72" y2="1"><stop offset="0" stop-color="#EB1738"/><stop offset="0.5" stop-color="#D60B29"/><stop offset="1" stop-color="#B50722"/></linearGradient>
+    <linearGradient id="sheen-liv-spzl" x1="0%" y1="0%" x2="64%" y2="100%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.19"/><stop offset="27%" stop-color="#FFFFFF" stop-opacity="0.045"/><stop offset="68%" stop-color="#000000" stop-opacity="0.08"/><stop offset="100%" stop-color="#000000" stop-opacity="0.28"/></linearGradient>
+    <radialGradient id="chest-liv-spzl" cx="50%" cy="27%" r="38%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shadow-liv-spzl" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#000000" stop-opacity="0.4"/><stop offset="100%" stop-color="#000000" stop-opacity="0"/></radialGradient>
+    <pattern id="weave-liv-spzl" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#FFFFFF" stroke-width="0.35" opacity="0.035"/><line x1="1.6" y1="0" x2="1.6" y2="3.2" stroke="#000000" stroke-width="0.4" opacity="0.09"/></pattern>
+    <pattern id="satin-liv-spzl" width="13" height="100" patternUnits="userSpaceOnUse"><rect width="2.2" height="100" fill="#FFFFFF" opacity="0.018"/><rect x="6.4" width="1.1" height="100" fill="#000000" opacity="0.08"/></pattern>
+  </defs>
+  <ellipse cx="50" cy="99" rx="34" ry="5" fill="url(#shadow-liv-spzl)"/>
+  <g clip-path="url(#clip-liv-spzl)">
+    <rect width="100" height="100" fill="url(#base-liv-spzl)"/><rect width="100" height="100" fill="url(#satin-liv-spzl)"/><rect width="100" height="100" fill="url(#weave-liv-spzl)"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#9C0820" stroke-opacity="0.3" stroke-width="1.45"/>
+    <path d="M37 13 C31 20 27 32 27 46 M63 13 C69 20 73 32 73 46" fill="none" stroke="#F4EEE4" stroke-opacity="0.9" stroke-width="0.72" transform="translate(0 -0.65)"/>
+    <path d="M38 10.5 C29 13 22 19 19 26 L14 43 M39.5 13.8 C31 16.1 25.2 22 22.5 28.4 L18 46 M62 10.5 C71 13 78 19 81 26 L86 43 M60.5 13.8 C69 16.1 74.8 22 77.5 28.4 L82 46" fill="none" stroke="#F4EEE4" stroke-width="1.7" stroke-linecap="round" opacity="0.97"/>
+    <path d="M31 53 Q34 67 32 88 M69 53 Q66 67 68 88 M43 28 Q41 48 43 83 M57 28 Q59 48 57 83" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M28 89 Q50 92 72 89" fill="none" stroke="#90071B" stroke-opacity="0.72" stroke-width="1.2"/><path d="M28 87.9 Q50 90.6 72 87.9" fill="none" stroke="#EF5365" stroke-opacity="0.32" stroke-width="0.45"/>
+    <path d="M39 7.4 L48.7 22.5 Q50 24.2 51.3 22.5 L61 7.4" fill="none" stroke="#9C0820" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M39 7.4 L48.7 22.5 Q50 24.2 51.3 22.5 L61 7.4" fill="none" stroke="#F4EEE4" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M39 7.4 L48.7 22.5 Q50 24.2 51.3 22.5 L61 7.4" fill="none" stroke="#DE1531" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M12.8 44.2 C15.8 47.7 19 49.1 22.8 48.2 M87.2 44.2 C84.2 47.7 81 49.1 77.2 48.2" fill="none" stroke="#BB0C28" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M13.1 43.65 C16 46.8 19.1 48.1 22.5 47.4 M86.9 43.65 C84 46.8 80.9 48.1 77.5 47.4" fill="none" stroke="#F16375" stroke-width="0.62" stroke-linecap="round"/>
+    <rect width="100" height="100" fill="url(#chest-liv-spzl)"/><rect width="100" height="100" fill="url(#sheen-liv-spzl)"/>
+  </g>
+  <path d="M50 6 C44 6 40 9 37 13 C32 14 28 13 24 15 C18 19 13 24 14 30 C13 36 12 42 13 46 C16 49 19 50 22 49 C24 48 26 47 27 46 L27 90 C26.7 94 29.5 97 33.5 97 L66.5 97 C70.5 97 73.3 94 73 90 L73 46 C74 47 76 48 78 49 C81 50 84 49 87 46 C88 42 87 36 86 30 C87 24 82 19 76 15 C72 13 68 14 63 13 C60 9 56 6 50 6 Z" fill="none" stroke="#000000" stroke-opacity="0.38" stroke-width="1.25"/>
+</svg>

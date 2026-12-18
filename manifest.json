@@ -1,0 +1,1100 @@
+{
+  "name": "FPL Analyzer Kits",
+  "updated": "2026-11-24",
+  "base": "https://kits.fpl-analyzer.com/kits/",
+  "count": 108,
+  "clubs": [
+    {
+      "code": "ARS",
+      "name": "Arsenal",
+      "kits": [
+        {
+          "id": "ARS",
+          "type": "home",
+          "label": "Home",
+          "file": "ARS.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/ARS.svg",
+          "bytes": 3718,
+          "path": "Home kits/ARS.svg"
+        },
+        {
+          "id": "ARS_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "ARS_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/ARS_AWAY.svg",
+          "bytes": 3807,
+          "path": "Away kits/ARS_AWAY.svg"
+        },
+        {
+          "id": "ARS_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "ARS_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/ARS_THIRD.svg",
+          "bytes": 3338,
+          "path": "Third kits/ARS_THIRD.svg"
+        },
+        {
+          "id": "ARS_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "ARS_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/ARS_GK.svg",
+          "bytes": 5029,
+          "path": "GKP kits/ARS_GK.svg"
+        },
+        {
+          "id": "ARS_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "ARS_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/ARS_AWAY_GK.svg",
+          "bytes": 5205,
+          "path": "GKP kits/ARS_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "AVL",
+      "name": "Aston Villa",
+      "kits": [
+        {
+          "id": "AVL",
+          "type": "home",
+          "label": "Home",
+          "file": "AVL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/AVL.svg",
+          "bytes": 3980,
+          "path": "Home kits/AVL.svg"
+        },
+        {
+          "id": "AVL_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "AVL_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/AVL_AWAY.svg",
+          "bytes": 3769,
+          "path": "Away kits/AVL_AWAY.svg"
+        },
+        {
+          "id": "AVL_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "AVL_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/AVL_THIRD.svg",
+          "bytes": 2783,
+          "path": "Third kits/AVL_THIRD.svg"
+        },
+        {
+          "id": "AVL_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "AVL_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/AVL_GK.svg",
+          "bytes": 6291,
+          "path": "GKP kits/AVL_GK.svg"
+        },
+        {
+          "id": "AVL_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "AVL_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/AVL_AWAY_GK.svg",
+          "bytes": 5146,
+          "path": "GKP kits/AVL_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "BOU",
+      "name": "Bournemouth",
+      "kits": [
+        {
+          "id": "BOU",
+          "type": "home",
+          "label": "Home",
+          "file": "BOU.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BOU.svg",
+          "bytes": 3166,
+          "path": "Home kits/BOU.svg"
+        },
+        {
+          "id": "BOU_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "BOU_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BOU_AWAY.svg",
+          "bytes": 3255,
+          "path": "Away kits/BOU_AWAY.svg"
+        },
+        {
+          "id": "BOU_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "BOU_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BOU_THIRD.svg",
+          "bytes": 4027,
+          "path": "Third kits/BOU_THIRD.svg"
+        },
+        {
+          "id": "BOU_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "BOU_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BOU_GK.svg",
+          "bytes": 5033,
+          "path": "GKP kits/BOU_GK.svg"
+        },
+        {
+          "id": "BOU_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "BOU_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BOU_AWAY_GK.svg",
+          "bytes": 5048,
+          "path": "GKP kits/BOU_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "BRE",
+      "name": "Brentford",
+      "kits": [
+        {
+          "id": "BRE",
+          "type": "home",
+          "label": "Home",
+          "file": "BRE.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BRE.svg",
+          "bytes": 3661,
+          "path": "Home kits/BRE.svg"
+        },
+        {
+          "id": "BRE_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "BRE_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BRE_AWAY.svg",
+          "bytes": 2881,
+          "path": "Away kits/BRE_AWAY.svg"
+        },
+        {
+          "id": "BRE_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "BRE_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BRE_THIRD.svg",
+          "bytes": 3178,
+          "path": "Third kits/BRE_THIRD.svg"
+        },
+        {
+          "id": "BRE_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "BRE_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BRE_GK.svg",
+          "bytes": 4941,
+          "path": "GKP kits/BRE_GK.svg"
+        },
+        {
+          "id": "BRE_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "BRE_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BRE_AWAY_GK.svg",
+          "bytes": 5225,
+          "path": "GKP kits/BRE_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "BHA",
+      "name": "Brighton",
+      "kits": [
+        {
+          "id": "BHA_125",
+          "type": "special",
+          "label": "125th anniversary",
+          "file": "BHA_125.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA_125.svg",
+          "bytes": 3370,
+          "path": "Special kits/BHA_125.svg"
+        },
+        {
+          "id": "BHA",
+          "type": "home",
+          "label": "Home",
+          "file": "BHA.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA.svg",
+          "bytes": 5298,
+          "path": "Home kits/BHA.svg"
+        },
+        {
+          "id": "BHA_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "BHA_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA_AWAY.svg",
+          "bytes": 5712,
+          "path": "Away kits/BHA_AWAY.svg"
+        },
+        {
+          "id": "BHA_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "BHA_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA_THIRD.svg",
+          "bytes": 3043,
+          "path": "Third kits/BHA_THIRD.svg"
+        },
+        {
+          "id": "BHA_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "BHA_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA_GK.svg",
+          "bytes": 4958,
+          "path": "GKP kits/BHA_GK.svg"
+        },
+        {
+          "id": "BHA_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "BHA_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/BHA_AWAY_GK.svg",
+          "bytes": 5294,
+          "path": "GKP kits/BHA_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "CHE",
+      "name": "Chelsea",
+      "kits": [
+        {
+          "id": "CHE",
+          "type": "home",
+          "label": "Home",
+          "file": "CHE.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE.svg",
+          "bytes": 3628,
+          "path": "Home kits/CHE.svg"
+        },
+        {
+          "id": "CHE_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "CHE_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE_AWAY.svg",
+          "bytes": 3286,
+          "path": "Away kits/CHE_AWAY.svg"
+        },
+        {
+          "id": "CHE_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "CHE_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE_THIRD.svg",
+          "bytes": 3351,
+          "path": "Third kits/CHE_THIRD.svg"
+        },
+        {
+          "id": "CHE_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "CHE_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE_GK.svg",
+          "bytes": 4941,
+          "path": "GKP kits/CHE_GK.svg"
+        },
+        {
+          "id": "CHE_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "CHE_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE_AWAY_GK.svg",
+          "bytes": 5275,
+          "path": "GKP kits/CHE_AWAY_GK.svg"
+        },
+        {
+          "id": "CHE_PREMATCH",
+          "type": "special",
+          "label": "Pre-match",
+          "file": "CHE_PREMATCH.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CHE_PREMATCH.svg",
+          "bytes": 4489,
+          "path": "Special kits/CHE_PREMATCH.svg"
+        }
+      ]
+    },
+    {
+      "code": "COV",
+      "name": "Coventry",
+      "kits": [
+        {
+          "id": "COV",
+          "type": "home",
+          "label": "Home",
+          "file": "COV.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV.svg",
+          "bytes": 3115,
+          "path": "Home kits/COV.svg"
+        },
+        {
+          "id": "COV_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "COV_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV_AWAY.svg",
+          "bytes": 2842,
+          "path": "Away kits/COV_AWAY.svg"
+        },
+        {
+          "id": "COV_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "COV_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV_THIRD.svg",
+          "bytes": 5736,
+          "path": "Third kits/COV_THIRD.svg"
+        },
+        {
+          "id": "COV_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "COV_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV_GK.svg",
+          "bytes": 4565,
+          "path": "GKP kits/COV_GK.svg"
+        },
+        {
+          "id": "COV_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "COV_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV_AWAY_GK.svg",
+          "bytes": 5654,
+          "path": "GKP kits/COV_AWAY_GK.svg"
+        },
+        {
+          "id": "COV_PINK",
+          "type": "special",
+          "label": "Pink",
+          "file": "COV_PINK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/COV_PINK.svg",
+          "bytes": 3884,
+          "path": "Special kits/COV_PINK.svg"
+        }
+      ]
+    },
+    {
+      "code": "CRY",
+      "name": "Crystal Palace",
+      "kits": [
+        {
+          "id": "CRY",
+          "type": "home",
+          "label": "Home",
+          "file": "CRY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CRY.svg",
+          "bytes": 3728,
+          "path": "Home kits/CRY.svg"
+        },
+        {
+          "id": "CRY_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "CRY_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CRY_AWAY.svg",
+          "bytes": 4013,
+          "path": "Away kits/CRY_AWAY.svg"
+        },
+        {
+          "id": "CRY_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "CRY_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CRY_THIRD.svg",
+          "bytes": 3617,
+          "path": "Third kits/CRY_THIRD.svg"
+        },
+        {
+          "id": "CRY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "CRY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CRY_GK.svg",
+          "bytes": 5036,
+          "path": "GKP kits/CRY_GK.svg"
+        },
+        {
+          "id": "CRY_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "CRY_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/CRY_AWAY_GK.svg",
+          "bytes": 5080,
+          "path": "GKP kits/CRY_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "EVE",
+      "name": "Everton",
+      "kits": [
+        {
+          "id": "EVE",
+          "type": "home",
+          "label": "Home",
+          "file": "EVE.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/EVE.svg",
+          "bytes": 2963,
+          "path": "Home kits/EVE.svg"
+        },
+        {
+          "id": "EVE_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "EVE_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/EVE_AWAY.svg",
+          "bytes": 2770,
+          "path": "Away kits/EVE_AWAY.svg"
+        },
+        {
+          "id": "EVE_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "EVE_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/EVE_THIRD.svg",
+          "bytes": 3161,
+          "path": "Third kits/EVE_THIRD.svg"
+        },
+        {
+          "id": "EVE_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "EVE_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/EVE_GK.svg",
+          "bytes": 4922,
+          "path": "GKP kits/EVE_GK.svg"
+        },
+        {
+          "id": "EVE_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "EVE_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/EVE_AWAY_GK.svg",
+          "bytes": 4751,
+          "path": "GKP kits/EVE_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "FUL",
+      "name": "Fulham",
+      "kits": [
+        {
+          "id": "FUL",
+          "type": "home",
+          "label": "Home",
+          "file": "FUL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/FUL.svg",
+          "bytes": 3262,
+          "path": "Home kits/FUL.svg"
+        },
+        {
+          "id": "FUL_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "FUL_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/FUL_AWAY.svg",
+          "bytes": 5248,
+          "path": "Away kits/FUL_AWAY.svg"
+        },
+        {
+          "id": "FUL_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "FUL_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/FUL_THIRD.svg",
+          "bytes": 6443,
+          "path": "Third kits/FUL_THIRD.svg"
+        },
+        {
+          "id": "FUL_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "FUL_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/FUL_GK.svg",
+          "bytes": 5028,
+          "path": "GKP kits/FUL_GK.svg"
+        },
+        {
+          "id": "FUL_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "FUL_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/FUL_AWAY_GK.svg",
+          "bytes": 5072,
+          "path": "GKP kits/FUL_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "HUL",
+      "name": "Hull",
+      "kits": [
+        {
+          "id": "HUL",
+          "type": "home",
+          "label": "Home",
+          "file": "HUL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/HUL.svg",
+          "bytes": 3882,
+          "path": "Home kits/HUL.svg"
+        },
+        {
+          "id": "HUL_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "HUL_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/HUL_AWAY.svg",
+          "bytes": 3186,
+          "path": "Away kits/HUL_AWAY.svg"
+        },
+        {
+          "id": "HUL_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "HUL_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/HUL_THIRD.svg",
+          "bytes": 4474,
+          "path": "Third kits/HUL_THIRD.svg"
+        },
+        {
+          "id": "HUL_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "HUL_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/HUL_GK.svg",
+          "bytes": 4561,
+          "path": "GKP kits/HUL_GK.svg"
+        },
+        {
+          "id": "HUL_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "HUL_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/HUL_AWAY_GK.svg",
+          "bytes": 5178,
+          "path": "GKP kits/HUL_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "IPS",
+      "name": "Ipswich",
+      "kits": [
+        {
+          "id": "IPS",
+          "type": "home",
+          "label": "Home",
+          "file": "IPS.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/IPS.svg",
+          "bytes": 4007,
+          "path": "Home kits/IPS.svg"
+        },
+        {
+          "id": "IPS_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "IPS_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/IPS_AWAY.svg",
+          "bytes": 4766,
+          "path": "Away kits/IPS_AWAY.svg"
+        },
+        {
+          "id": "IPS_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "IPS_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/IPS_THIRD.svg",
+          "bytes": 4292,
+          "path": "Third kits/IPS_THIRD.svg"
+        },
+        {
+          "id": "IPS_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "IPS_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/IPS_GK.svg",
+          "bytes": 5406,
+          "path": "GKP kits/IPS_GK.svg"
+        },
+        {
+          "id": "IPS_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "IPS_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/IPS_AWAY_GK.svg",
+          "bytes": 5603,
+          "path": "GKP kits/IPS_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "LEE",
+      "name": "Leeds",
+      "kits": [
+        {
+          "id": "LEE",
+          "type": "home",
+          "label": "Home",
+          "file": "LEE.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LEE.svg",
+          "bytes": 5671,
+          "path": "Home kits/LEE.svg"
+        },
+        {
+          "id": "LEE_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "LEE_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LEE_AWAY.svg",
+          "bytes": 2913,
+          "path": "Away kits/LEE_AWAY.svg"
+        },
+        {
+          "id": "LEE_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "LEE_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LEE_THIRD.svg",
+          "bytes": 7038,
+          "path": "Third kits/LEE_THIRD.svg"
+        },
+        {
+          "id": "LEE_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "LEE_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LEE_GK.svg",
+          "bytes": 5034,
+          "path": "GKP kits/LEE_GK.svg"
+        },
+        {
+          "id": "LEE_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "LEE_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LEE_AWAY_GK.svg",
+          "bytes": 5078,
+          "path": "GKP kits/LEE_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "LIV",
+      "name": "Liverpool",
+      "kits": [
+        {
+          "id": "LIV",
+          "type": "home",
+          "label": "Home",
+          "file": "LIV.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV.svg",
+          "bytes": 10515,
+          "path": "Home kits/LIV.svg"
+        },
+        {
+          "id": "LIV_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "LIV_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_AWAY.svg",
+          "bytes": 2923,
+          "path": "Away kits/LIV_AWAY.svg"
+        },
+        {
+          "id": "LIV_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "LIV_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_THIRD.svg",
+          "bytes": 3689,
+          "path": "Third kits/LIV_THIRD.svg"
+        },
+        {
+          "id": "LIV_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "LIV_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_GK.svg",
+          "bytes": 5064,
+          "path": "GKP kits/LIV_GK.svg"
+        },
+        {
+          "id": "LIV_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "LIV_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_AWAY_GK.svg",
+          "bytes": 5225,
+          "path": "GKP kits/LIV_AWAY_GK.svg"
+        },
+        {
+          "id": "LIV_SPZL",
+          "type": "special",
+          "label": "SPZL",
+          "file": "LIV_SPZL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_SPZL.svg",
+          "bytes": 4607,
+          "path": "Special kits/LIV_SPZL.svg"
+        },
+        {
+          "id": "LIV_GOLD_LEAF",
+          "type": "special",
+          "label": "Gold Leaf",
+          "file": "LIV_GOLD_LEAF.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/LIV_GOLD_LEAF.svg",
+          "bytes": 4988,
+          "path": "Special kits/LIV_GOLD_LEAF.svg"
+        }
+      ]
+    },
+    {
+      "code": "MCI",
+      "name": "Man City",
+      "kits": [
+        {
+          "id": "MCI",
+          "type": "home",
+          "label": "Home",
+          "file": "MCI.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI.svg",
+          "bytes": 4420,
+          "path": "Home kits/MCI.svg"
+        },
+        {
+          "id": "MCI_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "MCI_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_AWAY.svg",
+          "bytes": 3454,
+          "path": "Away kits/MCI_AWAY.svg"
+        },
+        {
+          "id": "MCI_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "MCI_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_THIRD.svg",
+          "bytes": 3576,
+          "path": "Third kits/MCI_THIRD.svg"
+        },
+        {
+          "id": "MCI_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "MCI_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_GK.svg",
+          "bytes": 5088,
+          "path": "GKP kits/MCI_GK.svg"
+        },
+        {
+          "id": "MCI_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "MCI_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_AWAY_GK.svg",
+          "bytes": 5489,
+          "path": "GKP kits/MCI_AWAY_GK.svg"
+        },
+        {
+          "id": "MCI_ESPORTS",
+          "type": "special",
+          "label": "Esports",
+          "file": "MCI_ESPORTS.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_ESPORTS.svg",
+          "bytes": 3380,
+          "path": "Special kits/MCI_ESPORTS.svg"
+        },
+        {
+          "id": "MCI_SPECIAL",
+          "type": "special",
+          "label": "Special",
+          "file": "MCI_SPECIAL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MCI_SPECIAL.svg",
+          "bytes": 6789,
+          "path": "Special kits/MCI_SPECIAL.svg"
+        }
+      ]
+    },
+    {
+      "code": "MUN",
+      "name": "Man Utd",
+      "kits": [
+        {
+          "id": "MUN",
+          "type": "home",
+          "label": "Home",
+          "file": "MUN.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN.svg",
+          "bytes": 3903,
+          "path": "Home kits/MUN.svg"
+        },
+        {
+          "id": "MUN_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "MUN_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN_AWAY.svg",
+          "bytes": 3894,
+          "path": "Away kits/MUN_AWAY.svg"
+        },
+        {
+          "id": "MUN_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "MUN_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN_THIRD.svg",
+          "bytes": 3112,
+          "path": "Third kits/MUN_THIRD.svg"
+        },
+        {
+          "id": "MUN_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "MUN_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN_GK.svg",
+          "bytes": 4932,
+          "path": "GKP kits/MUN_GK.svg"
+        },
+        {
+          "id": "MUN_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "MUN_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN_AWAY_GK.svg",
+          "bytes": 5152,
+          "path": "GKP kits/MUN_AWAY_GK.svg"
+        },
+        {
+          "id": "MUN_SPZL",
+          "type": "special",
+          "label": "SPZL",
+          "file": "MUN_SPZL.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/MUN_SPZL.svg",
+          "bytes": 4601,
+          "path": "Special kits/MUN_SPZL.svg"
+        }
+      ]
+    },
+    {
+      "code": "NEW",
+      "name": "Newcastle",
+      "kits": [
+        {
+          "id": "NEW",
+          "type": "home",
+          "label": "Home",
+          "file": "NEW.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NEW.svg",
+          "bytes": 3315,
+          "path": "Home kits/NEW.svg"
+        },
+        {
+          "id": "NEW_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "NEW_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NEW_AWAY.svg",
+          "bytes": 3494,
+          "path": "Away kits/NEW_AWAY.svg"
+        },
+        {
+          "id": "NEW_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "NEW_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NEW_THIRD.svg",
+          "bytes": 3853,
+          "path": "Third kits/NEW_THIRD.svg"
+        },
+        {
+          "id": "NEW_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "NEW_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NEW_GK.svg",
+          "bytes": 6296,
+          "path": "GKP kits/NEW_GK.svg"
+        },
+        {
+          "id": "NEW_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "NEW_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NEW_AWAY_GK.svg",
+          "bytes": 5053,
+          "path": "GKP kits/NEW_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "NFO",
+      "name": "Nott'm Forest",
+      "kits": [
+        {
+          "id": "NFO",
+          "type": "home",
+          "label": "Home",
+          "file": "NFO.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NFO.svg",
+          "bytes": 3987,
+          "path": "Home kits/NFO.svg"
+        },
+        {
+          "id": "NFO_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "NFO_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NFO_AWAY.svg",
+          "bytes": 3488,
+          "path": "Away kits/NFO_AWAY.svg"
+        },
+        {
+          "id": "NFO_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "NFO_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NFO_THIRD.svg",
+          "bytes": 4764,
+          "path": "Third kits/NFO_THIRD.svg"
+        },
+        {
+          "id": "NFO_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "NFO_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NFO_GK.svg",
+          "bytes": 5039,
+          "path": "GKP kits/NFO_GK.svg"
+        },
+        {
+          "id": "NFO_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "NFO_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/NFO_AWAY_GK.svg",
+          "bytes": 4761,
+          "path": "GKP kits/NFO_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "TOT",
+      "name": "Spurs",
+      "kits": [
+        {
+          "id": "TOT",
+          "type": "home",
+          "label": "Home",
+          "file": "TOT.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/TOT.svg",
+          "bytes": 4799,
+          "path": "Home kits/TOT.svg"
+        },
+        {
+          "id": "TOT_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "TOT_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/TOT_AWAY.svg",
+          "bytes": 6461,
+          "path": "Away kits/TOT_AWAY.svg"
+        },
+        {
+          "id": "TOT_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "TOT_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/TOT_THIRD.svg",
+          "bytes": 5230,
+          "path": "Third kits/TOT_THIRD.svg"
+        },
+        {
+          "id": "TOT_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "TOT_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/TOT_GK.svg",
+          "bytes": 4949,
+          "path": "GKP kits/TOT_GK.svg"
+        },
+        {
+          "id": "TOT_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "TOT_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/TOT_AWAY_GK.svg",
+          "bytes": 5608,
+          "path": "GKP kits/TOT_AWAY_GK.svg"
+        }
+      ]
+    },
+    {
+      "code": "SUN",
+      "name": "Sunderland",
+      "kits": [
+        {
+          "id": "SUN",
+          "type": "home",
+          "label": "Home",
+          "file": "SUN.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/SUN.svg",
+          "bytes": 5480,
+          "path": "Home kits/SUN.svg"
+        },
+        {
+          "id": "SUN_AWAY",
+          "type": "away",
+          "label": "Away",
+          "file": "SUN_AWAY.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/SUN_AWAY.svg",
+          "bytes": 4608,
+          "path": "Away kits/SUN_AWAY.svg"
+        },
+        {
+          "id": "SUN_THIRD",
+          "type": "third",
+          "label": "Third",
+          "file": "SUN_THIRD.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/SUN_THIRD.svg",
+          "bytes": 4510,
+          "path": "Third kits/SUN_THIRD.svg"
+        },
+        {
+          "id": "SUN_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper",
+          "file": "SUN_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/SUN_GK.svg",
+          "bytes": 4562,
+          "path": "GKP kits/SUN_GK.svg"
+        },
+        {
+          "id": "SUN_AWAY_GK",
+          "type": "goalkeeper",
+          "label": "Goalkeeper away",
+          "file": "SUN_AWAY_GK.svg",
+          "url": "https://kits.fpl-analyzer.com/kits/SUN_AWAY_GK.svg",
+          "bytes": 5047,
+          "path": "GKP kits/SUN_AWAY_GK.svg"
+        }
+      ]
+    }
+  ]
+}
