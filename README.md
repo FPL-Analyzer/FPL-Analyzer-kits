@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://raw.githubusercontent.com/FPL-Analyzer/FPL-Analyzer-kits/main/media/showcase.mp4">
+<a href="https://cdn.jsdelivr.net/gh/FPL-Analyzer/FPL-Analyzer-kits@main/media/showcase.mp4">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="media/poster.png">
     <img src="media/preview.webp" width="100%" alt="FPL Analyzer Kits, 2026/27. Watch the 20-second showcase.">
@@ -15,7 +15,7 @@ Club colours and patterns, without crests, sponsors or manufacturer logos.
 <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ffc52b?style=flat-square&amp;labelColor=212126"></a>
 <a href="https://github.com/FPL-Analyzer/FPL-Analyzer-kits/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/FPL-Analyzer/FPL-Analyzer-kits?style=flat-square&amp;labelColor=212126&amp;color=ffc52b&amp;logo=github"></a>
 
-[**Watch the film (20s)**](https://raw.githubusercontent.com/FPL-Analyzer/FPL-Analyzer-kits/main/media/showcase.mp4) · [**Browse all kits**](GALLERY.md) · [**Download SVG or PNG**](https://kits.fpl-analyzer.com/library) · [**Get the ZIP**](https://github.com/FPL-Analyzer/FPL-Analyzer-kits/archive/refs/heads/main.zip)
+[**Watch the film (20s)**](https://cdn.jsdelivr.net/gh/FPL-Analyzer/FPL-Analyzer-kits@main/media/showcase.mp4) · [**MP4**](https://raw.githubusercontent.com/FPL-Analyzer/FPL-Analyzer-kits/main/media/showcase.mp4) · [**Browse all kits**](GALLERY.md) · [**Download SVG or PNG**](https://kits.fpl-analyzer.com/library) · [**Get the ZIP**](https://github.com/FPL-Analyzer/FPL-Analyzer-kits/archive/refs/heads/main.zip)
 
 </div>
 
